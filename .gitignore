@@ -1,0 +1,18 @@
+# Spring Boot
+ems-backend/target/
+ems-backend/*.log
+*.class
+
+# React
+ems-frontend/node_modules/
+ems-frontend/build/
+
+# IDE
+.settings/
+.project
+.classpath
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
